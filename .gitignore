@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+results/answers/mock.jsonl
+results/judgments/mock.jsonl
